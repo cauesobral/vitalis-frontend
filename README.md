@@ -30,7 +30,6 @@ O projeto foi criado com o objetivo de aplicar boas práticas de desenvolvimento
 * Associação entre paciente e médico
 * Consulta de agendamentos
 * Atualização e cancelamento de consultas
-* 
 ---
 
 ## Tecnologias Utilizadas
